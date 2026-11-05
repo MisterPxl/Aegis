@@ -21,7 +21,7 @@ namespace Astra.Aegis
         private Button _fixSafeButton;
         private AegisFinding _selectedFinding;
 
-        [MenuItem("Tools/Astra/Aegis/Project Health")]
+        [MenuItem("Tools/Astra/Aegis Project Health", priority = 5)]
         public static void Open()
         {
             AegisDashboardWindow window = GetWindow<AegisDashboardWindow>();
@@ -29,7 +29,7 @@ namespace Astra.Aegis
             window.Show();
         }
 
-        [MenuItem("Tools/Astra/Aegis/Run Validation")]
+        [MenuItem("Tools/Astra/Aegis/Run Validation", priority = 210)]
         public static void RunFromMenu()
         {
             AegisDashboardWindow window = GetWindow<AegisDashboardWindow>();
@@ -37,7 +37,7 @@ namespace Astra.Aegis
             window.StartRun();
         }
 
-        [MenuItem("Tools/Astra/Aegis/Diagnostics/List Rules")]
+        [MenuItem("Tools/Astra/Aegis/List Rules", priority = 211)]
         public static void ListRules()
         {
             List<AegisRuleAsset> rules = AegisRuleDiscovery.DiscoverRules();

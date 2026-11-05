@@ -60,7 +60,7 @@ namespace Astra.Aegis.Integrations.Valkyrie
                     GUIUtility.ExitGUI();
                 }
                 if (GUILayout.Button("Dashboard", EditorStyles.miniButton, GUILayout.Width(72f)))
-                    EditorApplication.ExecuteMenuItem("Tools/Astra/Aegis/Project Health");
+                    EditorApplication.ExecuteMenuItem("Tools/Astra/Aegis Project Health");
             }
             if (!string.IsNullOrEmpty(_lastMessage) && !known)
                 EditorGUILayout.HelpBox(_lastMessage, MessageType.None);
